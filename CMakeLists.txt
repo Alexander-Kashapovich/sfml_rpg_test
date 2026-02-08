@@ -7,7 +7,6 @@ set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin)
 
 set(SRC_DIR "src")
 file(GLOB_RECURSE SRC_CPP "${SRC_DIR}/*.cpp")
-file(GLOB_RECURSE SRC_H "${SRC_DIR}/*.h")
 
 
 set(SFML_DIR "${CMAKE_CURRENT_SOURCE_DIR}/libs/SFML-2.6.1/lib/cmake/SFML")
